@@ -1,0 +1,33 @@
+RFP read. Key shape: $1.4B industrial IoT manufacturer, Azure-first, 280TB → ~1PB by year 5, real-time IoT ingest, Power BI non-negotiable, multi-region EU+US East, lakehouse with open formats. Competing against Databricks, Snowflake, Microsoft Fabric, and a regional vendor. Several aggressive commercial and legal terms (uncapped liability, 99.99% SLA with instant termination right, 35% min discount, Net 90, MFN, unrestricted audit, full IP assignment, subprocessor consent at sole discretion). Standard playbook applies — push back on the worst, give on what they truly need.
+
+Spawning all four specialists in parallel now.All four specialists spawned in parallel. Ending turn to wait for their replies.Competitive intel landed. Waiting on the other three.Technical fit landed. Strong fit overall, 99.99% SLA surfaced as the main cost gotcha. Waiting on pricing and legal.Legal landed. Three walk clauses identified (4.1, 4.3, 4.5). Waiting on pricing.All four specialists in. Synthesising now.
+
+Key reconciliations across reports:
+- **SLA**: Tech + Pricing bake 99.99% in as a priced add-on (active-active multi-region, $100K/yr in the $940K list build); Legal rightly rejects the "any miss → instant terminate + full refund" remedy. Position: deliver 99.99% via active-active, contractual remedy is service credits.
+- **Termination for convenience**: Both Legal and Pricing converge on 90-day notice. Reconciling on refunds — going with Pricing's pro-rated refund of unconsumed prepaid fees (cleaner SaaS standard) and dropping Legal's wind-down fee, since the 90-day notice already protects revenue.
+- **MFN**: Hard no across both; offer annual benchmark review right.
+- **Discount**: Lead 22% ($733K Y1–Y3), floor 27% ($686K). Reject 35%.
+- **Top references**: Initech Sensors (best fit), Globex Manufacturing, Stark Industries.
+- **Biggest competitive threat**: Microsoft Fabric. Counter is Initech proof point + real-time SLA + multi-cloud optionality.
+- **Implementation**: 24 weeks, three milestones (W8, W16, W24).
+
+No BTS-branding skill is mounted in this environment; I'll build a properly branded docx directly using `python-docx` with a BTS-Synthetic visual identity (navy + accent gold, corporate cover, headers/footers, styled tables).Document built and saved. 49 KB docx, 10 styled tables, 7 numbered sections plus cover and executive summary, all four specialists' work synthesised into a single coherent response.
+
+**Deliverable:** `/mnt/session/outputs/BTS-Synthetic_Proposal_Response_AcmeCorp.docx`
+
+**Summary of the deal as we're playing it:**
+
+| Dimension | Position |
+|---|---|
+| **Headline commercial** | $733K/yr Y1–Y3, 22% off $940K list — inclusive of 99.99% SLA and multi-region active-active. Y4–Y5 with CPI+2% cap-5%. 5-year total $3.78M. |
+| **Discount floor** | 27% ($686K/yr) with VP sign-off. Walk below that — Pied Piper lesson. |
+| **Technical fit** | High. All 10 workload/capability lines score Full Fit except ML pipelines (Partial — planned, not active). |
+| **3 lead messages** | Power BI DirectQuery at 600-seat scale; 3× headroom on streaming (250K vs. 80K eps); per-table EU residency at catalog layer. |
+| **Implementation** | 24 weeks, three milestones (W8 first prod / W16 core mig / W24 Teradata-off). |
+| **References** | Initech Sensors (best fit — beat Fabric), Globex Manufacturing, Stark Industries. |
+| **Biggest threat** | Microsoft Fabric. Counter: real-time SLA maturity + multi-cloud optionality + transparent TCO. |
+| **Three walk clauses** | §4.1 uncapped liability (cap at 24mo fees); §4.3 any-miss-terminate (service credits, sustained-breach test); §4.5 sole-discretion subprocessor veto (notice + reasoned objection). |
+| **Negotiable clauses** | §4.4 IP (Stark licence-back template), §4.2 audit (2x/yr, notice, SOC2 in lieu), §3.4 MFN (replace with benchmark right), §3.5 termination (90-day notice, pro-rated refund). |
+| **Hard nos** | 35% discount, Net 90, MFN, no-escalator Y4–Y5, unbundling 99.99% SLA. |
+
+The response is direct about what we won't accept and brings concrete counter-language for every flagged clause rather than blank redlines. Next step requested in the cover: 60-min technical readout with Marcus Webb + 30-min commercial session with Sarah Chen.

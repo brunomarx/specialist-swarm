@@ -1,0 +1,6 @@
+SAV SOC — Incident Triage Summary
+Alert: RANSOMWARE-C2-2026-001
+Timestamp: 2026-06-16T13:41:12.652882Z
+Session: sesn_01KzF4aRAbcKYn1KYieoWAKy
+Coordinator: agent_01LsLL4Pgu2vYe5MXr2Lvoik
+Report: outputs/incident-report.md
